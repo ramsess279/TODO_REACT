@@ -4,7 +4,7 @@ backend/node_modules/
 frontend/node_modules/
 
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -34,37 +34,37 @@ backend/prisma/dev.db-journal
 backend/prisma/migrations/*/migration.sql
 
 # Coverage
-coverage/coverage/
+coverage/
 .nyc_output
 
-# IDE & OS# IDE & OS
+# IDE & OS
 .vscode/
-.idea/a/
-*.swp*.swp
+.idea/
+*.swp
 *.swo
 *~
-.DS_Store.DS_Store
+.DS_Store
 Thumbs.db
 
-# Temporary files# Temporary files
+# Temporary files
 *.tmp
 *.temp
 
 # Output of 'npm pack'
-*.tgzz
+*.tgz
 
-# Yarn Integrity filen Integrity file
-.yarn-integritytegrity
+# Yarn Integrity file
+.yarn-integrity
 
-# REPL historyL history
-.node_repl_history_repl_history
+# REPL history
+.node_repl_history
 
-# Output# Output
+# Output
 pids
 *.pid
 *.seed
-*.pid.lockid.lock
+*.pid.lock
 
 # Others
-jspm_packages/es/
+jspm_packages/
 .npm
