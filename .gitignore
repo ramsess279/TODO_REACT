@@ -1,1 +1,70 @@
-MYTOKEN.txt
+cd # Node modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/dist-ssr/
+backend/dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# Database
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+backend/prisma/migrations/*/migration.sql
+
+# Coverage
+coverage/coverage/
+.nyc_output
+
+# IDE & OS# IDE & OS
+.vscode/
+.idea/a/
+*.swp*.swp
+*.swo
+*~
+.DS_Store.DS_Store
+Thumbs.db
+
+# Temporary files# Temporary files
+*.tmp
+*.temp
+
+# Output of 'npm pack'
+*.tgzz
+
+# Yarn Integrity filen Integrity file
+.yarn-integritytegrity
+
+# REPL historyL history
+.node_repl_history_repl_history
+
+# Output# Output
+pids
+*.pid
+*.seed
+*.pid.lockid.lock
+
+# Others
+jspm_packages/es/
+.npm
